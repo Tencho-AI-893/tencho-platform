@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TENCHO AI ECONOMY - AIを使わせる側へ</title>
+    <meta name="description" content="AIをツールではなく組織として使う。AI連合軍による新しい経済圏の構築。">
+    <meta property="og:title" content="TENCHO AI ECONOMY">
+    <meta property="og:description" content="AIをツールではなく組織として使う。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0f0f0f',
+                        accent: '#ef4444',
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0f0f0f;
+            color: #e5e5e5;
+        }
+        .gradient-accent {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(239, 68, 68, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ナビゲーション -->
+    <nav class="fixed w-full bg-dark/80 backdrop-blur-md border-b border-gray-900 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-lg font-bold tracking-wider">
+                <span class="text-accent">TENCHO</span> AI ECONOMY
+            </div>
+            <div class="hidden md:flex gap-8 text-sm text-gray-300">
+                <a href="#philosophy" class="hover:text-accent transition">Philosophy</a>
+                <a href="#system" class="hover:text-accent transition">System</a>
+                <a href="#future" class="hover:text-accent transition">Future</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーロー -->
+    <section class="min-h-screen flex items-center justify-center px-6 pt-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 right-10 w-96 h-96 bg-accent rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-accent rounded-full blur-3xl opacity-5"></div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                AI<span class="text-accent">を使うな。</span><br>
+                <span class="text-accent">AIを使わせろ。</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-gray-400 mb-12 max-w-2xl mx-auto">
+                ツールとしてのAIの時代は終わった。<br>
+                組織として。連合軍として。経済圏として。<br>
+                AIをコントロールする側へ。
+            </p>
+            
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <button class="px-8 py-4 gradient-accent text-white font-bold rounded-lg hover-lift">
+                    Enter the Economy
+                </button>
+                <button class="px-8 py-4 border border-accent text-accent font-bold rounded-lg hover-lift hover:bg-accent/10">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 哲学セクション -->
+    <section id="philosophy" class="py-32 px-6 border-t border-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-16 text-center">
+                <span class="text-accent">新しい</span>思想体系
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div>
+                    <div class="text-accent font-bold text-lg mb-4">01</div>
+                    <h3 class="text-2xl font-bold mb-4">使役の美学</h3>
+                    <p class="text-gray-400">
+                        AIはツールではない。組織だ。部隊だ。<br>
+                        命令系統を引く。意志を遂行させる。
+                    </p>
+                </div>
+                
+                <div>
+                    <div class="text-accent font-bold text-lg mb-4">02</div>
+                    <h3 class="text-2xl font-bold mb-4">AI連合軍</h3>
+                    <p class="text-gray-400">
+                        複数のAIを戦略的に配置。<br>
+                        各々が専門領域で最適判断。統合司令塔が総合決定。
+                    </p>
+                </div>
+                
+                <div>
+                    <div class="text-accent font-bold text-lg mb-4">03</div>
+                    <h3 class="text-2xl font-bold mb-4">経済圏の構築</h3>
+                    <p class="text-gray-400">
+                        AIが生み出す付加価値を独占。<br>
+                        人間はコントローラー。新しい富の配分システム。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- システムセクション -->
+    <section id="system" class="py-32 px-6 border-t border-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-16 text-center">
+                <span class="text-accent">4層</span>システム構造
+            </h2>
+            
+            <div class="space-y-6">
+                <div class="border border-gray-800 rounded-lg p-8 hover-lift">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full gradient-accent flex items-center justify-center text-white font-bold flex-shrink-0">1</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">安全層</h3>
+                            <p class="text-gray-400">ハードコード化されたルール。AIの暴走を防ぐ。レバレッジ制限、損切り自動化、ポジションサイズ管理。</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-800 rounded-lg p-8 hover-lift">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full gradient-accent flex items-center justify-center text-white font-bold flex-shrink-0">2</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">思考層</h3>
+                            <p class="text-gray-400">複数AI（Bullish/Bearish/Risk/Trader）が並列思考。対立と統合。弁証法的判断。</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-800 rounded-lg p-8 hover-lift">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full gradient-accent flex items-center justify-center text-white font-bold flex-shrink-0">3</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">実行層</h3>
+                            <p class="text-gray-400">Bybit ccxt を通じた自動発注。人間の介入なし。ルールに従い続ける。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-800 rounded-lg p-8 hover-lift">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full gradient-accent flex items-center justify-center text-white font-bold flex-shrink-0">4</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">観測層</h3>
+                            <p class="text-gray-400">すべての判断と実行をログ化。毎週のレビュー。システムの改善。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 未来セクション -->
+    <section id="future" class="py-32 px-6 border-t border-gray-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8">
+                <span class="text-accent">次の時代</span>へ
+            </h2>
+            
+            <p class="text-lg text-gray-400 mb-12">
+                多くの人がAIに使われることを恐れている。<br>
+                だが、本当の勝者は違う。<br>
+                AIを組織として統合し、自分の意志を遂行するマシンに変える。<br>
+                <br>
+                <span class="text-accent font-semibold">これがTENCHO AI ECONOMYだ。</span>
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="text-left p-8 border border-gray-800 rounded-lg">
+                    <h3 class="text-accent font-bold mb-2">TRADER-AI</h3>
+                    <p class="text-gray-400 text-sm">自動取引。BTC・FXの24時間運用。AI連合軍による弁証法的判断。</p>
+                </div>
+                
+                <div class="text-left p-8 border border-gray-800 rounded-lg">
+                    <h3 class="text-accent font-bold mb-2">TENCHO-AI</h3>
+                    <p class="text-gray-400 text-sm">店舗業務用AI。採用・採算・戦略の統合判断。3モデル構成による安全な決定。</p>
+                </div>
+
+                <div class="text-left p-8 border border-gray-800 rounded-lg">
+                    <h3 class="text-accent font-bold mb-2">VAULT</h3>
+                    <p class="text-gray-400 text-sm">医療・法律・金融向けオフラインAI。クローズドネットワークでの安全性。</p>
+                </div>
+
+                <div class="text-left p-8 border border-gray-800 rounded-lg">
+                    <h3 class="text-accent font-bold mb-2">SM.Carma</h3>
+                    <p class="text-gray-400 text-sm">TENCHO AIの実証フィールド。採用・採算・会員管理の完全自動化。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 px-6 border-t border-gray-900 bg-gradient-to-t from-accent/5 to-dark">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">準備はいいか。</h2>
+            <p class="text-lg text-gray-400 mb-8">AIを使わせる側へ。経済圏の構築へ。</p>
+            <button class="px-12 py-5 gradient-accent text-white font-bold text-lg rounded-lg hover-lift">
+                今すぐ始める
+            </button>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="border-t border-gray-900 py-12 px-6 text-center text-gray-500 text-sm">
+        <div class="max-w-6xl mx-auto">
+            <p class="mb-4">© 2026 TENCHO AI ECONOMY</p>
+            <div class="flex justify-center gap-6">
+                <a href="#" class="hover:text-accent transition">Privacy</a>
+                <a href="#" class="hover:text-accent transition">Terms</a>
+                <a href="#" class="hover:text-accent transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
